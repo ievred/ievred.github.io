@@ -2,7 +2,23 @@
 layout: default
 title: Publications
 ---
-	<h1>{{ page.title }}</h1>
+<h1>{{ page.title }}</h1>
+
+<h2>Research highlights</h2>
+<div class="cards">
+	{% for item in site.data.highlights %}
+	<div class="card">
+		<span class="venue {{ item.badge }}">{{ item.venue }}</span>
+		<h3><a href="{{ item.links[0].url }}">{{ item.title }}</a></h3>
+		<p>{{ item.description }}</p>
+		<div class="card-links">
+			{% for link in item.links %}<a href="{{ link.url }}">{{ link.name }} &rarr;</a>{% endfor %}
+		</div>
+	</div>
+	{% endfor %}
+</div>
+
+<h2>Full publication list and resources</h2>
   <p>The list of my publications can be found on one of these sites:</p>
 	<ul>
     <li><a href="http://dblp.uni-trier.de/pers/hd/r/Redko:Ievgen">dblp</a></li>

@@ -1,4 +1,4 @@
-# Featured research shown on the homepage (most recent first).
+# Featured research shown on the Publications page.
 # badge: optional style -> "award" (gold) or "oss" (green); default is blue.
 - venue: "NeurIPS 2025 Workshop"
   title: "BERT²S: Workshop on Time Series Foundation Models"

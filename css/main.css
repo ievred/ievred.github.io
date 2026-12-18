@@ -119,36 +119,33 @@ ul { font-size: 1.05em; }
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 18px;
+    gap: 14px;
 }
 .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 18px 20px;
+    background: #fff;
+    border: 1px solid #eaedf0;
+    border-radius: 8px;
+    padding: 14px 16px;
     display: flex;
     flex-direction: column;
-    transition: transform .15s ease, box-shadow .15s ease;
 }
-.card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(31, 41, 51, 0.08); }
+.card:hover { border-color: #d7dce2; }
 .card .venue {
     align-self: flex-start;
-    font-size: 0.75em;
-    font-weight: 700;
-    text-transform: uppercase;
+    font-size: 0.72em;
+    font-weight: 600;
     letter-spacing: 0.04em;
-    color: #fff;
-    background: var(--accent);
-    border-radius: 6px;
-    padding: 2px 8px;
-    margin-bottom: 10px;
+    color: #536171;
+    background: #f0f2f4;
+    border-radius: 4px;
+    padding: 2px 7px;
+    margin-bottom: 8px;
 }
-.card .venue.award { background: #c27c0e; }
-.card .venue.oss { background: #2f855a; }
-.card h3 { font-size: 1.02em; margin: 0 0 8px; line-height: 1.35; }
+.card .venue.award, .card .venue.oss { color: #536171; background: #f0f2f4; }
+.card h3 { font-size: 0.98em; margin: 0 0 6px; line-height: 1.4; }
 .card h3 a { color: var(--text); }
-.card p { font-size: 0.92em; color: var(--muted); margin: 0 0 12px; flex: 1; }
-.card .card-links { font-size: 0.88em; display: flex; gap: 12px; flex-wrap: wrap; }
+.card p { font-size: 0.9em; color: var(--muted); margin: 0 0 10px; flex: 1; }
+.card .card-links { font-size: 0.85em; display: flex; gap: 12px; flex-wrap: wrap; }
 
 /* News */
 ul.posts { padding: 0; margin: 0 0 16px; font-size: 1em; }

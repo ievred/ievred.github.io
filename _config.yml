@@ -1,2 +1,3 @@
 name: Ievgen Redko
 markdown: kramdown
+exclude: [tools, README.md]
