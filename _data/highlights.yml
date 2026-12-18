@@ -1,0 +1,65 @@
+# Featured research shown on the homepage (most recent first).
+# badge: optional style -> "award" (gold) or "oss" (green); default is blue.
+- venue: "NeurIPS 2025 Workshop"
+  title: "BERT²S: Workshop on Time Series Foundation Models"
+  description: "I co-organized a NeurIPS'25 workshop bringing together the community working on foundation models for time series."
+  links:
+    - name: Website
+      url: https://berts-workshop.github.io/
+
+- venue: "Open source · 2025"
+  badge: oss
+  title: "Mantis: Lightweight Foundation Model for Time Series Classification"
+  description: "A state-of-the-art 8M-parameter foundation model for time series classification, open-sourced on the Hugging Face hub."
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2502.15637
+    - name: Hugging Face
+      url: https://huggingface.co/paris-noah/Mantis-8M
+
+- venue: "CVPR 2025"
+  title: "From Alexnet to Transformers: Measuring the Non-linearity of Deep Neural Networks with Affine Optimal Transport"
+  description: "A theoretically sound non-linearity signature of deep networks, derived from closed-form optimal transport maps."
+  links:
+    - name: Paper
+      url: https://openaccess.thecvf.com/content/CVPR2025/html/Bouniot_From_Alexnet_to_Transformers_Measuring_the_Non-linearity_of_Deep_Neural_CVPR_2025_paper.html
+    - name: Project page
+      url: https://qbouniot.github.io/affscore_website/
+
+- venue: "ICLR 2025"
+  title: "Zero-shot Model-based Reinforcement Learning using Large Language Models"
+  description: "Disentangled in-context learning lets pre-trained LLMs predict continuous dynamics for model-based RL."
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2410.11711
+    - name: OpenReview
+      url: https://openreview.net/forum?id=uZFXpPrwSh
+    - name: Code
+      url: https://github.com/abenechehab/dicl
+
+- venue: "NeurIPS 2024 · Spotlight"
+  badge: award
+  title: "Analysing Multi-Task Regression via Random Matrix Theory with Application to Time Series Forecasting"
+  description: "A random matrix theory analysis of multi-task regression, with direct gains for multivariate forecasting."
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2406.10327
+    - name: OpenReview
+      url: https://openreview.net/forum?id=FFW6rPz48Z
+
+- venue: "ICML 2024 · Oral"
+  badge: award
+  title: "SAMformer: Unlocking the Potential of Transformers in Time Series Forecasting"
+  description: "A shallow transformer with sharpness-aware minimization and channel-wise attention reaching state-of-the-art forecasting."
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2402.10198
+    - name: Code
+      url: https://github.com/romilbert/samformer
+
+- venue: "Preprint · 2024"
+  title: "Large Language Models as Markov Chains"
+  description: "An equivalence between autoregressive LLMs and Markov chains used to derive generalization guarantees."
+  links:
+    - name: arXiv
+      url: https://arxiv.org/abs/2410.02724

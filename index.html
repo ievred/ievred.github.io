@@ -2,65 +2,50 @@
 layout: default
 title: Ievgen Redko
 ---
-<head>
-    <style>
-    {
-        box-sizing: border-box;
-    }
-    /* Set additional styling options for the columns*/
-    .column {
-    float: left;
-    width: 70%;
-    }
-	    
-    .columnR {
-    float: right;
-    width: 30%;
-    }
-	    
-    div{
-    margins:0 px;
-    overflow:hidden;
-    }
+<section class="hero">
+	<img src="photo.jpg" alt="Ievgen Redko">
+	<div class="bio">
+		<h1>Ievgen Redko</h1>
+		<p class="role">AI Research Manager · Schneider Electric</p>
+		<p>I work on <b>foundation models for energy</b> at Schneider Electric. Previously, I led the
+		<a href="https://gtsbrain-paris.github.io/">time series team</a> at Paris Noah's Ark Lab, where we built
+		foundation models for time series, and was a visiting researcher at <a href="https://www.aalto.fi/en">Aalto University</a>
+		and the <a href="https://fcai.fi/">Finnish Center for Artificial Intelligence</a> in the
+		<a href="https://irobotics.aalto.fi/">Intelligent Robotics</a> group. Between 2016 and 2022, I was an associate professor
+		at University of Lyon working on fundamental machine learning with applications in health-related areas.</p>
+		<div class="tags">
+			<span class="tag">Foundation models</span>
+			<span class="tag">Time series</span>
+			<span class="tag">Transfer learning</span>
+			<span class="tag">Real-world applications</span>
+		</div>
+		<div class="links">
+			<a class="btn" href="https://scholar.google.fr/citations?user=qJ1-XewAAAAJ&hl=en">Google Scholar</a>
+			<a class="btn" href="https://github.com/ievred/ievred.github.io/blob/master/cv/CV.pdf">CV</a>
+			<a class="btn" href="https://huggingface.co/paris-noah">Hugging Face</a>
+			<a class="btn" href="mailto:ievgen.redko@gmail.com">Contact</a>
+		</div>
+	</div>
+</section>
 
-
-    .row:after {
-    content: "";
-    display: table;
-    clear: both;
-    }
-    </style>
-
- </head>
- <body>
-  
-<div class="row">	 
-<div style="width: 30%; float:left">
-<h1></h1>
-	<h1></h1>
-        <img src = "photo.jpg" style='max-width: 80%; max-height: 80vh; width: auto; margin: auto;>'/>
+<h2>Research highlights</h2>
+<div class="cards">
+	{% for item in site.data.highlights %}
+	<div class="card">
+		<span class="venue {{ item.badge }}">{{ item.venue }}</span>
+		<h3><a href="{{ item.links[0].url }}">{{ item.title }}</a></h3>
+		<p>{{ item.description }}</p>
+		<div class="card-links">
+			{% for link in item.links %}<a href="{{ link.url }}">{{ link.name }} &rarr;</a>{% endfor %}
+		</div>
+	</div>
+	{% endfor %}
 </div>
 
-<div style="width: 60%; float:left">
-<textbox>
-   <h1>Ievgen Redko</h1>
-	<p> <b>AI research manager</b> at Schneider Electric working on foundation models for energy. Prior to that, I was an ML research lead at Paris Noah's Akr Lab, and a visiting researcher at <a href="https://www.aalto.fi/en">Aalto University</a> and <a href="https://fcai.fi/">Finnish Center for Artificial Intelligence</a> working in the <a href="https://irobotics.aalto.fi/">Intelligent Robotics</a> group.
-	I held an associate professor position at University of Lyon working on fundamental machine learning with applications in health-related areas between 2016 and 2022.</p>
-	<p>My main areas of interest are <b>foundation models</b>, <b>time-series</b> and <b>their real-world applications</b>.</p>
-   </textbox>
-</div>
-</div>
- </body>
-
-<!---
-<hr> 
- <p style="color:rgb(176, 58, 46); text-align:center";> Two open Ph.D. positions on game theory and deep learning. Contact me for more details.</p>
-<hr>
---->
-<h2>Recent news</h1>
-	<ul class="posts">
-	  {% for post in site.posts %}
-	    <li><span>{{ post.date | date_to_string }}</span> » <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></li>
-	  {% endfor %}
-	</ul>
-</div><!-- /.blurb -->
+<h2>Recent news</h2>
+<ul class="posts">
+	{% for post in site.posts limit:10 %}
+	<li><span>{{ post.date | date: "%b %Y" }}</span><a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></li>
+	{% endfor %}
+</ul>
+<p><a href="/news">All news &rarr;</a></p>
